@@ -1,3 +1,8 @@
+## 1.0.1
+
+* Shortened `pubspec.yaml` package description to meet pub.dev 180-character limit.
+* Updated Studio screenshots with bundled Roboto and MaterialIcons rendering.
+
 ## 1.0.0
 
 * Initial production release of `motion_canvas`.

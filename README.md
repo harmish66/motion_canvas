@@ -31,7 +31,7 @@ Add `motion_canvas` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  motion_canvas: ^1.0.0
+  motion_canvas: ^1.0.1
 ```
 
 Then run:
