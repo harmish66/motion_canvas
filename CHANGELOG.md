@@ -1,3 +1,8 @@
+## 1.0.2
+
+* Added pub.dev and MIT license badges, an Effect Reference table, and a Combining Effects & Theming guide to `README.md`.
+* Pinned `README.md` screenshot URLs to `v1.0.2` for reliable image caching on pub.dev.
+
 ## 1.0.1
 
 * Shortened `pubspec.yaml` package description to meet pub.dev 180-character limit.

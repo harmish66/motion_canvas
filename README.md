@@ -1,5 +1,8 @@
 # Motion Canvas
 
+[![pub package](https://img.shields.io/pub/v/motion_canvas.svg)](https://pub.dev/packages/motion_canvas)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
 A lightweight, customizable animated background and visual effects library for Flutter. Build interactive mesh gradients, liquid waves, floating blobs, particle fields, aurora curtains, touch ripples, and film-grain noise overlays without writing complex `CustomPainter`, `AnimationController`, or shader boilerplate.
 
 ## Features
@@ -23,7 +26,19 @@ Run the included **Motion Canvas Studio** app in `example/` to preview, customiz
 
 | Home Grid | Effect Preview | Customization |
 | :---: | :---: | :---: |
-| ![Home Grid](https://raw.githubusercontent.com/harmish66/motion_canvas/main/doc/screenshots/home.png) | ![Effect Preview](https://raw.githubusercontent.com/harmish66/motion_canvas/main/doc/screenshots/preview.png) | ![Customization](https://raw.githubusercontent.com/harmish66/motion_canvas/main/doc/screenshots/customize.png) |
+| ![Home Grid](https://raw.githubusercontent.com/harmish66/motion_canvas/v1.0.2/doc/screenshots/home.png) | ![Effect Preview](https://raw.githubusercontent.com/harmish66/motion_canvas/v1.0.2/doc/screenshots/preview.png) | ![Customization](https://raw.githubusercontent.com/harmish66/motion_canvas/v1.0.2/doc/screenshots/customize.png) |
+
+## Effect Reference
+
+| Effect | Dedicated Widget | Key Parameters | Best For |
+| --- | --- | --- | --- |
+| `MotionEffect.meshGradient` | `MeshGradientBackground` | `colors`, `gradientStops`, `direction` | Hero banners, auth screens |
+| `MotionEffect.liquidWaves` | `LiquidWaveBackground` | `waveAmplitude`, `waveFrequency`, `waveLayers` | Audio/wellness apps, footers |
+| `MotionEffect.floatingBlobs` | `FloatingBlobsBackground` | `shapeSize`, `blurRadius`, `blobCount` | Onboarding, ambient cards |
+| `MotionEffect.particleField` | `ParticleFieldBackground` | `particleCount`, `connectionDistance` | Tech/AI dashboards, interactive headers |
+| `MotionEffect.aurora` | `AuroraBackground` | `waveLayers`, `blurRadius`, `colors` | Dark-mode showcases, splash screens |
+| `MotionEffect.ripple` | `RippleBackground` | `rippleRadius`, `rippleDuration` | Tactile surfaces, tap feedback |
+| `MotionEffect.noise` | `NoiseBackground` | `noiseIntensity`, `enableGrain` | Subtle film-grain texture overlays |
 
 ## Installation
 
@@ -31,7 +46,7 @@ Add `motion_canvas` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  motion_canvas: ^1.0.1
+  motion_canvas: ^1.0.2
 ```
 
 Then run:
@@ -165,6 +180,24 @@ MotionCanvas(
 ```
 
 For hardware gyroscope parallax, pass an optional normalized `Stream<Offset>` (`-1.0` to `1.0` per axis) via `tiltStream`. On platforms without a stream, `MotionCanvas` falls back gracefully without requesting device permissions.
+
+## Combining Effects & Theming
+
+Layer multiple effects together (for example, an animated mesh gradient with a subtle film-grain overlay), or share defaults across a subtree with `MotionCanvasTheme`:
+
+```dart
+MotionCanvasTheme(
+  data: const MotionCanvasThemeData.aurora(),
+  child: Stack(
+    fit: StackFit.expand,
+    children: const <Widget>[
+      AuroraBackground(),
+      NoiseBackground(noiseIntensity: 0.14, opacity: 0.5),
+      Center(child: Text('Layered Motion Canvas')),
+    ],
+  ),
+)
+```
 
 ## Customization Options
 
