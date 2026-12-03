@@ -2,7 +2,7 @@ name: motion_canvas
 description: >-
   Lightweight, customizable animated backgrounds and visual effects for Flutter:
   mesh gradients, liquid waves, floating blobs, particles, aurora, and ripples.
-version: 1.0.2
+version: 1.1.0
 homepage: https://github.com/harmish66/motion_canvas
 repository: https://github.com/harmish66/motion_canvas
 issue_tracker: https://github.com/harmish66/motion_canvas/issues

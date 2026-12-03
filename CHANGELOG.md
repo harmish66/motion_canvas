@@ -1,3 +1,9 @@
+## 1.1.0
+
+* Added `MotionEffect.starfield` (`StarfieldBackground` & `StarfieldPainter`) for 3D perspective twinkling starfields with motion streaks and pointer steering.
+* Added `LayeredMotionCanvas` and `MotionCanvasLayer` for declaratively stacking multiple animated effects within a single `RepaintBoundary`.
+* Added **Starfield Warp** to the Motion Canvas Studio example app.
+
 ## 1.0.2
 
 * Added pub.dev and MIT license badges, an Effect Reference table, and a Combining Effects & Theming guide to `README.md`.

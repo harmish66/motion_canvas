@@ -3,6 +3,7 @@
 library;
 
 // Core
+export 'src/core/layered_motion_canvas.dart';
 export 'src/core/motion_canvas_config.dart';
 export 'src/core/motion_canvas_controller.dart';
 export 'src/core/motion_canvas_painter.dart';
@@ -24,6 +25,8 @@ export 'src/effects/particle_field/particle_field_background.dart';
 export 'src/effects/particle_field/particle_field_painter.dart';
 export 'src/effects/ripple/ripple_background.dart';
 export 'src/effects/ripple/ripple_painter.dart';
+export 'src/effects/starfield/starfield_background.dart';
+export 'src/effects/starfield/starfield_painter.dart';
 
 // Interactions
 export 'src/interactions/gyroscope_interaction.dart';

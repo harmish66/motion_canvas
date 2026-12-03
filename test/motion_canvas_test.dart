@@ -110,6 +110,14 @@ void main() {
         const AuroraBackground(child: Text('aurora')),
         const RippleBackground(child: Text('ripple')),
         const NoiseBackground(child: Text('noise')),
+        const StarfieldBackground(child: Text('starfield')),
+        const LayeredMotionCanvas(
+          layers: <MotionCanvasLayer>[
+            MotionCanvasLayer(effect: MotionEffect.meshGradient),
+            MotionCanvasLayer(effect: MotionEffect.starfield),
+          ],
+          child: Text('layered'),
+        ),
       ];
 
       for (final widget in widgets) {
@@ -122,7 +130,7 @@ void main() {
         await tester.pump(const Duration(milliseconds: 50));
       }
 
-      expect(find.text('noise'), findsOneWidget);
+      expect(find.text('layered'), findsOneWidget);
     });
 
     testWidgets('inherits MotionCanvasTheme when using default config',

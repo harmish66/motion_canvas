@@ -7,7 +7,7 @@ A lightweight, customizable animated background and visual effects library for F
 
 ## Features
 
-- **7 Built-in Effects**:
+- **8 Built-in Effects**:
   - `MeshGradientBackground` (`MotionEffect.meshGradient`)
   - `LiquidWaveBackground` (`MotionEffect.liquidWaves`)
   - `FloatingBlobsBackground` (`MotionEffect.floatingBlobs`)
@@ -15,6 +15,8 @@ A lightweight, customizable animated background and visual effects library for F
   - `AuroraBackground` (`MotionEffect.aurora`)
   - `RippleBackground` (`MotionEffect.ripple`)
   - `NoiseBackground` (`MotionEffect.noise`)
+  - `StarfieldBackground` (`MotionEffect.starfield`)
+- **Layered Composition**: `LayeredMotionCanvas` + `MotionCanvasLayer` to stack multiple effects in a single `RepaintBoundary`.
 - **Zero Unnecessary Dependencies**: Built purely on the Flutter SDK (`flutter/widgets.dart`).
 - **Programmatic Controller**: `MotionCanvasController` for play, pause, resume, stop, reset, live color updates, intensity, and speed control.
 - **Interactive Input**: `MotionInteraction` for touch attraction/repulsion, desktop/web mouse hover, tap ripples, and optional gyroscope tilt stream parallax.
@@ -39,6 +41,7 @@ Run the included **Motion Canvas Studio** app in `example/` to preview, customiz
 | `MotionEffect.aurora` | `AuroraBackground` | `waveLayers`, `blurRadius`, `colors` | Dark-mode showcases, splash screens |
 | `MotionEffect.ripple` | `RippleBackground` | `rippleRadius`, `rippleDuration` | Tactile surfaces, tap feedback |
 | `MotionEffect.noise` | `NoiseBackground` | `noiseIntensity`, `enableGrain` | Subtle film-grain texture overlays |
+| `MotionEffect.starfield` | `StarfieldBackground` | `starCount`, `intensity`, `colors` | Space themes, 3D hero backgrounds |
 
 ## Installation
 
@@ -46,7 +49,7 @@ Add `motion_canvas` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  motion_canvas: ^1.0.2
+  motion_canvas: ^1.1.0
 ```
 
 Then run:

@@ -185,5 +185,22 @@ class EffectPreset {
         intensity: 0.8,
       ),
     ),
+    EffectPreset(
+      effect: MotionEffect.starfield,
+      name: 'Starfield Warp',
+      category: EffectCategory.particles,
+      description:
+          '3D perspective starfield with twinkling stars and motion streaks.',
+      defaultConfig: MotionCanvasConfig(
+        colors: <Color>[
+          Color(0xFFE2E8F0),
+          Color(0xFF38BDF8),
+          Color(0xFF2DD4BF),
+        ],
+        backgroundColor: Color(0xFF050814),
+        particleCount: 80,
+        intensity: 0.75,
+      ),
+    ),
   ];
 }

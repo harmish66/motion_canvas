@@ -7,6 +7,7 @@ import '../effects/mesh_gradient/mesh_gradient_painter.dart';
 import '../effects/noise/noise_painter.dart';
 import '../effects/particle_field/particle_field_painter.dart';
 import '../effects/ripple/ripple_painter.dart';
+import '../effects/starfield/starfield_painter.dart';
 import '../interactions/gyroscope_interaction.dart';
 import '../interactions/motion_interaction.dart';
 import '../interactions/mouse_interaction.dart';
@@ -39,6 +40,9 @@ enum MotionEffect {
 
   /// Subtle animated film-grain and noise texture.
   noise,
+
+  /// 3D perspective starfield with twinkling stars and motion streaks.
+  starfield,
 }
 
 /// Primary widget for rendering customizable animated backgrounds and visual
@@ -302,6 +306,14 @@ class _MotionCanvasState extends State<MotionCanvas>
         );
       case MotionEffect.noise:
         return NoisePainter(
+          progressListenable: _animationController,
+          config: config,
+          interaction: widget.interaction,
+          interactionState: _interactionState,
+          elapsedProvider: elapsedProvider,
+        );
+      case MotionEffect.starfield:
+        return StarfieldPainter(
           progressListenable: _animationController,
           config: config,
           interaction: widget.interaction,
