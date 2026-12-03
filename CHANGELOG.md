@@ -1,0 +1,15 @@
+## 1.0.0
+
+* Initial production release of `motion_canvas`.
+* Implemented seven `CustomPainter`-based animated visual effects:
+  * `MotionEffect.meshGradient` (`MeshGradientBackground`)
+  * `MotionEffect.liquidWaves` (`LiquidWaveBackground`)
+  * `MotionEffect.floatingBlobs` (`FloatingBlobsBackground`)
+  * `MotionEffect.particleField` (`ParticleFieldBackground`)
+  * `MotionEffect.aurora` (`AuroraBackground`)
+  * `MotionEffect.ripple` (`RippleBackground`)
+  * `MotionEffect.noise` (`NoiseBackground`)
+* Added `MotionCanvasController` for programmatic playback (`play`, `pause`, `resume`, `stop`, `reset`), live color updates, intensity updates, and speed scaling.
+* Added `MotionInteraction` supporting touch attraction/repulsion, mouse hover, tap ripples, and optional gyroscope tilt stream parallax with graceful fallback.
+* Added `MotionCanvasTheme`, `MotionPerformanceMode`, `TickerMode` awareness, and reduced-motion (`MediaQuery.disableAnimations`) support.
+* Added the `Motion Canvas Studio` example application in `example/`.
